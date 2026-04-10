@@ -1,11 +1,11 @@
 import React from 'react'
 
-const footer = () => {
+const Footer = () => {
   return (
     <div>
-        
+jkashdn,ashd
     </div>
   )
 }
 
-export default footer
+export default Footer

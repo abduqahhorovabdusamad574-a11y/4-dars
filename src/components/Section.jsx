@@ -1,11 +1,11 @@
 import React from 'react'
 
-const section = () => {
+const Section = () => {
   return (
     <div>
-        <h1></h1>
+        <h1>hjkashdjasd o oken vercel organdi</h1>
     </div>
   )
 }
 
-export default section
+export default Section

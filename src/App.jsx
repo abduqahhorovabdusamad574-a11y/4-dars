@@ -1,7 +1,7 @@
 import React from 'react'
-import Header from './components/Header.jsx'
-import Section from './components/Section.jsx'
-import Footer from './components/Footer.jsx'
+import Header from './components/Header'
+import Section from './components/Section'
+import Footer from './components/Footer'
 
 
 const App = () => {
